@@ -198,7 +198,7 @@ Salas sincronizadas sobre Spotify Connect. O host toca e cada pessoa ouve pela p
 <div align="center">
 
 <img src="https://custom-icon-badges.demolab.com/badge/31-reposit%C3%B3rios-1F6FEB?style=for-the-badge&logo=repo&logoColor=white&labelColor=0D1117" alt="repositórios" />
-<img src="https://custom-icon-badges.demolab.com/badge/2270-commits-1F6FEB?style=for-the-badge&logo=git-commit&logoColor=white&labelColor=0D1117" alt="commits" />
+<img src="https://custom-icon-badges.demolab.com/badge/2271-commits-1F6FEB?style=for-the-badge&logo=git-commit&logoColor=white&labelColor=0D1117" alt="commits" />
 <img src="https://custom-icon-badges.demolab.com/badge/17-linguagens-1F6FEB?style=for-the-badge&logo=code-square&logoColor=white&labelColor=0D1117" alt="linguagens" />
 
 </div>
@@ -216,7 +216,7 @@ CSS          █░░░░░░░░░░░░░░░░░░░░░�
 Outras       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3%
 ```
 
-<sub>JavaScript, HTML, C++, PowerShell, Dockerfile, PL/pgSQL, Handlebars, CMake, Inno Setup, C compõem "Outras". Código de terceiros herdado de forks está fora da conta para não distorcer o número. Atualizado automaticamente em 30/11/2026.</sub>
+<sub>JavaScript, HTML, C++, PowerShell, Dockerfile, PL/pgSQL, Handlebars, CMake, Inno Setup, C compõem "Outras". Código de terceiros herdado de forks está fora da conta para não distorcer o número. Atualizado automaticamente em 07/12/2026.</sub>
 <!-- STATS:END -->
 
 <div align="center">
